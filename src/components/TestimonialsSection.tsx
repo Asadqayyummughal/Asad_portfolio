@@ -9,7 +9,6 @@ interface Testimonial {
   content: string;
   avatar: string;
   verified?: boolean;
-  isSample?: boolean;
 }
 
 const TestimonialsSection = () => {
@@ -87,13 +86,13 @@ const TestimonialsSection = () => {
       {/* Header */}
       <div className="testimonials-header animate-fade-in-up reveal-on-scroll">
         <div>
-          <span className="section-label">Sample Testimonials</span>
+          <span className="section-label">Client Feedback</span>
           <div className="section-label-line" />
-          <h2 className="section-title-serif">Client Feedback<br />Examples</h2>
+          <h2 className="section-title-serif">What People<br />Say About Me</h2>
         </div>
         <div className="testimonials-header__right">
           <p className="testimonials-intro">
-            These fictional examples are for layout preview only; they are not statements from actual clients. Replace them with approved client feedback when available.
+            Have we worked together? I’d love to hear about your experience. You can leave genuine feedback below.
           </p>
         </div>
       </div>
@@ -110,15 +109,10 @@ const TestimonialsSection = () => {
             <div className="tcard-quote">"</div>
             <p className="tcard-content">{t.content}</p>
             <div className="tcard-author">
-              {t.isSample ? (
-                <div className="tcard-avatar tcard-avatar--sample" aria-hidden="true">EX</div>
-              ) : (
-                <img src={t.avatar} alt={t.name} className="tcard-avatar" />
-              )}
+              <img src={t.avatar} alt={t.name} className="tcard-avatar" />
               <div className="tcard-author-info">
                 <p className="tcard-name">
                   {t.name}
-                  {t.isSample && <span className="sample-badge">Fictional sample</span>}
                   {t.verified && (
                     <span className="verified-badge" title="Verified Client">
                       <Check size={12} />

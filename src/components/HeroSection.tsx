@@ -11,7 +11,7 @@ const HeroSection = () => {
   const defaultHero = {
     eyebrow: 'Senior Angular Developer | Full Stack (MEAN) | Web3',
     headline: 'Asad\nQayyum',
-    sub: 'Full-stack developer with 5 years of experience building enterprise web applications, CRM platforms, e-commerce dashboards, and decentralized apps.',
+    sub: 'Full-stack developer with 5+ years of experience building Angular CRM and commerce platforms, multi-chain dApps, and Next.js marketplaces with complete vendor and admin systems.',
     roleTitle: 'Full Stack\nDeveloper',
     name: 'Asad Qayyum'
   };

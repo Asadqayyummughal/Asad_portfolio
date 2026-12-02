@@ -3,12 +3,12 @@
     "hero": {
       "eyebrow": "Senior Angular Developer | Full Stack (MEAN) | Web3",
       "headline": "Asad\nQayyum",
-      "sub": "Full-stack developer with 5 years of experience building enterprise web applications, CRM platforms, e-commerce dashboards, and decentralized apps.",
+      "sub": "Full-stack developer with 5+ years of experience building Angular CRM and commerce platforms, multi-chain dApps, and Next.js marketplaces with complete vendor and admin systems.",
       "roleTitle": "Full Stack\nDeveloper",
       "name": "Asad Qayyum"
     },
     "about": {
-      "text": "Senior Angular Developer with 5 years of experience across the MEAN stack. I build CRM platforms, e-commerce dashboards, and decentralized applications, with experience in REST APIs, role-based access control, real-time features, and multi-chain wallet integration."
+      "text": "Senior Angular Developer with 5+ years of experience across the MEAN stack. I build CRM platforms, e-commerce dashboards, and decentralized applications, with experience in REST APIs, role-based access control, real-time features, and multi-chain wallet integration."
     },
     "contact": {
       "email": "asadqayyum582@gmail.com",
@@ -21,24 +21,44 @@
         "role": "Senior Angular Developer",
         "company": "TeckWalks",
         "period": "Nov 2024 - Present",
-        "description": "Built Pawn CRM with real-time chat, voice calling, SMS, scheduling, campaign tools, role-based permissions, and live notifications. Delivered Store-On-Board, a responsive e-commerce admin dashboard, and contributed Node.js APIs with JWT authentication and Joi validation.",
-        "technologies": ["Angular", "TypeScript", "Node.js", "WebSockets", "JWT", "Joi"]
+        "description": "Built Pawn CRM features for live chat, voice calls, SMS, calendar scheduling, and email campaigns. Implemented configurable role-based permissions and WebSocket notifications. Delivered Store-On-Board with product and order management, CSV contact import, and a Kanban sales pipeline; also contributed Node.js APIs with JWT authentication and Joi validation.",
+        "technologies": [
+          "Angular",
+          "TypeScript",
+          "Node.js",
+          "WebSockets",
+          "JWT",
+          "Joi"
+        ]
       },
       {
         "id": 2,
         "role": "Angular Developer",
         "company": "Vizz Web Solutions",
         "period": "Jan 2022 - Oct 2024",
-        "description": "Developed dApps for Ethereum, BNB Smart Chain, and Solana, including a multi-chain token presale and NFT marketplace features. Built Node.js/Express APIs and an affiliate referral system, and used NgRx for state management.",
-        "technologies": ["Angular", "NgRx", "Node.js", "Express.js", "MongoDB", "web3.js", "wagmi"]
+        "description": "Developed Angular dApps for Ethereum, BNB Smart Chain, and Solana, including the Utherverse token presale and ElmonX marketplace features for browsing, minting, and trading. Built Node.js/Express APIs with JWT authentication and centralized error handling, optimized MongoDB schemas and queries, and implemented hierarchical affiliate tracking with automated commission calculations.",
+        "technologies": [
+          "Angular",
+          "NgRx",
+          "Node.js",
+          "Express.js",
+          "MongoDB",
+          "web3.js",
+          "wagmi"
+        ]
       },
       {
         "id": 3,
         "role": "Associate Software Engineer",
         "company": "Cloud Tek",
         "period": "Oct 2021 - May 2022",
-        "description": "Built responsive Angular interfaces and MVP backend features, including CRUD workflows with authorization for internal applications.",
-        "technologies": ["Angular", "JavaScript", "Node.js", "REST APIs"]
+        "description": "Built responsive Angular interfaces and MVP backend features for internal applications, including authorized CRUD workflows.",
+        "technologies": [
+          "Angular",
+          "JavaScript",
+          "Node.js",
+          "REST APIs"
+        ]
       }
     ],
     "projects": [
@@ -96,59 +116,73 @@
         "title": "Utherverse Presale",
         "description": "Frontend delivery for a multi-chain token presale dApp supporting USDT, USDC, DAI, and ETH, with secure transaction handling. The live site presents membership packages, token access, and beta access.",
         "image": "projects/utherverse-presale.png",
-        "tags": ["Angular", "web3.js", "Ethereum", "BNB Smart Chain", "Solana"],
-        "links": { "live": "https://utherverse_affiliate.nexusecosystem.io/", "github": "" }
+        "tags": [
+          "Angular",
+          "web3.js",
+          "Ethereum",
+          "BNB Smart Chain",
+          "Solana"
+        ],
+        "links": {
+          "live": "https://utherverse_affiliate.nexusecosystem.io/",
+          "github": ""
+        }
       },
       {
         "id": 5,
         "title": "ElmonX NFT Marketplace",
         "description": "Contributed Angular frontend features for a licensed NFT marketplace, including browsing, minting, and trading digital collectibles. ElmonX now showcases limited digital collectibles, drops, and auctions.",
         "image": "projects/elmonx.png",
-        "tags": ["Angular", "NFT", "Web3"],
-        "links": { "live": "https://elmonx.com/", "github": "" }
+        "tags": [
+          "Angular",
+          "NFT",
+          "Web3"
+        ],
+        "links": {
+          "live": "https://elmonx.com/",
+          "github": ""
+        }
       },
       {
         "id": 6,
         "title": "Med-Care Solutions LLC",
         "description": "Website for a medical billing company that presents its revenue cycle management services for healthcare providers.",
         "image": "projects/medcare-solutions.png",
-        "tags": ["Healthcare", "Medical Billing", "Business Website"],
-        "links": { "live": "https://medcaresolutionsllc.com/home", "github": "" }
+        "tags": [
+          "Healthcare",
+          "Medical Billing",
+          "Business Website"
+        ],
+        "links": {
+          "live": "https://medcaresolutionsllc.com/home",
+          "github": ""
+        }
       },
       {
         "id": 7,
         "title": "Umbrella Healthcare LLC",
         "description": "Healthcare billing website focused on claim submissions, reimbursement, and revenue cycle services.",
         "image": "projects/umbrella-healthcare.png",
-        "tags": ["Healthcare", "Medical Billing", "Business Website"],
-        "links": { "live": "https://umbrellahealthcarellc.com/", "github": "" }
+        "tags": [
+          "Healthcare",
+          "Medical Billing",
+          "Business Website"
+        ],
+        "links": {
+          "live": "https://umbrellahealthcarellc.com/",
+          "github": ""
+        }
       }
     ]
   },
   "testimonials": [
     {
-      "id": 1,
-      "name": "Sample client",
-      "role": "Fictional example · CRM project",
-      "content": "Sample review: Asad helped shape a clearer CRM workflow, with real-time tools that made day-to-day coordination easier.",
-      "avatar": "",
-      "isSample": true
-    },
-    {
-      "id": 2,
-      "name": "Sample client",
-      "role": "Fictional example · E-commerce project",
-      "content": "Sample review: The vendor and admin dashboards bring product and order management into one organized experience.",
-      "avatar": "",
-      "isSample": true
-    },
-    {
-      "id": 3,
-      "name": "Sample client",
-      "role": "Fictional example · Website project",
-      "content": "Sample review: The website presents the services clearly and gives visitors a straightforward way to get in touch.",
-      "avatar": "",
-      "isSample": true
+      "id": 1796231624614,
+      "name": "Asad",
+      "role": "Client",
+      "content": "this is a test testimonail",
+      "avatar": "https://www.gravatar.com/avatar/876e571fc20fdaee34170f277566b65c?d=identicon&s=200",
+      "email": "asadqayyumbscs@gmail.com"
     }
   ]
 }

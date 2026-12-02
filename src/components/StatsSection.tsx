@@ -2,7 +2,7 @@ import './StatsSection.css';
 import { Calendar, Briefcase, Network, Layers, ArrowRight } from 'lucide-react';
 
 const stats = [
-  { value: '5', label: 'Years of Experience', icon: Calendar },
+  { value: '5+', label: 'Years of Experience', icon: Calendar },
   { value: '3', label: 'Blockchain Networks', icon: Network },
   { value: '3', label: 'Focus Areas: CRM, Commerce, Web3', icon: Briefcase },
   { value: 'MEAN', label: 'Core Full-Stack Stack', icon: Layers },
@@ -20,7 +20,7 @@ const StatsSection = () => {
             Building Digital<br />Solutions That<br />Make Impact
           </h2>
           <p className="stats-desc">
-            I am Asad Qayyum, a full-stack developer with 5 years of experience building enterprise applications. My work spans Angular and MEAN stack products, CRM and e-commerce systems, and Web3 applications across Ethereum, BNB Smart Chain, and Solana.
+            I am Asad Qayyum, a full-stack developer with 5+ years of experience building enterprise applications. My work spans Angular and MEAN stack products, CRM and e-commerce systems, and Web3 applications across Ethereum, BNB Smart Chain, and Solana.
           </p>
           <button className="btn-pill" onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}>
             Work With Me <ArrowRight size={16} />

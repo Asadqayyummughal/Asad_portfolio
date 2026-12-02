@@ -9,7 +9,7 @@ const defaultExperiences = [
     role: 'Senior Angular Developer',
     company: 'TeckWalks',
     period: 'Nov 2024 – Present',
-    description: 'Built Pawn CRM with real-time chat, voice calling, SMS, scheduling, campaign tools, role-based permissions, and live notifications. Delivered Store-On-Board, a responsive e-commerce admin dashboard, and contributed Node.js APIs with JWT authentication and Joi validation.',
+    description: 'Built Pawn CRM features for live chat, voice calls, SMS, calendar scheduling, and email campaigns. Implemented configurable role-based permissions and WebSocket notifications. Delivered Store-On-Board with product and order management, CSV contact import, and a Kanban sales pipeline; also contributed Node.js APIs with JWT authentication and Joi validation.',
     technologies: ['Angular', 'TypeScript', 'Node.js', 'WebSockets', 'JWT', 'Joi']
   },
   {
@@ -17,7 +17,7 @@ const defaultExperiences = [
     role: 'Angular Developer',
     company: 'Vizz Web Solutions',
     period: 'Jan 2022 – Oct 2024',
-    description: 'Developed dApps for Ethereum, BNB Smart Chain, and Solana, including a multi-chain token presale and NFT marketplace features. Built Node.js/Express APIs and an affiliate referral system, and used NgRx for state management.',
+    description: 'Developed Angular dApps for Ethereum, BNB Smart Chain, and Solana, including the Utherverse token presale and ElmonX marketplace features for browsing, minting, and trading. Built Node.js/Express APIs with JWT authentication and centralized error handling, optimized MongoDB schemas and queries, and implemented hierarchical affiliate tracking with automated commission calculations.',
     technologies: ['Angular', 'NgRx', 'Node.js', 'Express.js', 'MongoDB', 'web3.js', 'wagmi']
   },
   {
@@ -25,7 +25,7 @@ const defaultExperiences = [
     role: 'Associate Software Engineer',
     company: 'Cloud Tek',
     period: 'Oct 2021 – May 2022',
-    description: 'Built responsive Angular interfaces and MVP backend features, including CRUD workflows with authorization for internal applications.',
+    description: 'Built responsive Angular interfaces and MVP backend features for internal applications, including authorized CRUD workflows.',
     technologies: ['Angular', 'JavaScript', 'Node.js', 'REST APIs']
   }
 ];

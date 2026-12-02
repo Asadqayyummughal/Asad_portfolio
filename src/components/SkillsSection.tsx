@@ -1,18 +1,18 @@
 import './SkillsSection.css';
 
 const skills = [
-  { name: 'Angular', group: 'Frontend', icon: 'angularjs/angularjs-original.svg', color: '#dd0031' },
-  { name: 'Next.js', group: 'Frontend', icon: 'nextjs/nextjs-original.svg', color: '#111827' },
-  { name: 'React.js', group: 'Frontend', icon: 'react/react-original.svg', color: '#61dafb' },
-  { name: 'TypeScript', group: 'Frontend', icon: 'typescript/typescript-original.svg', color: '#3178c6' },
-  { name: 'JavaScript', group: 'Frontend', icon: 'javascript/javascript-original.svg', color: '#f7df1e' },
-  { name: 'Node.js / Express.js', group: 'Backend', icon: 'nodejs/nodejs-original.svg', color: '#339933' },
-  { name: 'MongoDB', group: 'Backend', icon: 'mongodb/mongodb-original.svg', color: '#47a248' },
-  { name: 'WebSockets / Socket.IO', group: 'Backend', color: '#111827' },
-  { name: 'web3.js', group: 'Web3', color: '#f0a500' },
-  { name: 'REST APIs', group: 'Backend', color: '#2563eb' },
+  { name: 'Angular', group: 'Enterprise UI', icon: 'angularjs/angularjs-original.svg', color: '#dd0031' },
+  { name: 'Next.js', group: 'Vendor + admin apps', icon: 'nextjs/nextjs-original.svg', color: '#111827' },
+  { name: 'React.js', group: 'Reusable interfaces', icon: 'react/react-original.svg', color: '#61dafb' },
+  { name: 'TypeScript', group: 'Typed JavaScript', icon: 'typescript/typescript-original.svg', color: '#3178c6' },
+  { name: 'JavaScript', group: 'ES6+', icon: 'javascript/javascript-original.svg', color: '#f7df1e' },
+  { name: 'Node.js / Express.js', group: 'APIs + backend', icon: 'nodejs/nodejs-original.svg', color: '#339933' },
+  { name: 'MongoDB', group: 'NoSQL database', icon: 'mongodb/mongodb-original.svg', color: '#47a248' },
+  { name: 'WebSockets / Socket.IO', group: 'Real-time updates', color: '#111827' },
+  { name: 'web3.js', group: 'Web3 integration', color: '#f0a500' },
+  { name: 'REST APIs', group: 'Service integration', color: '#2563eb' },
   { name: 'Web3 Networks', group: 'Ethereum · BNB · Solana', color: '#627eea' },
-  { name: 'AWS & Docker', group: 'Cloud & DevOps', icon: 'docker/docker-original.svg', color: '#2496ed' },
+  { name: 'AWS & Docker', group: 'Cloud deployment', icon: 'docker/docker-original.svg', color: '#2496ed' },
 ];
 
 const SkillsSection = () => {
@@ -24,7 +24,7 @@ const SkillsSection = () => {
         <div className="section-label-line" />
         <h2 className="section-title-serif">Technologies<br />I Work With</h2>
         <p className="skills-desc">
-          Frontend, backend, cloud, and Web3 technologies used across my professional work. Next.js is also used in my multi-vendor e-commerce project.
+          From Angular and Next.js interfaces to Node.js services, MongoDB, and REST APIs, I build full-stack products with real-time features, cloud deployment, and Web3 integrations.
         </p>
       </div>
 
