@@ -15,29 +15,71 @@ interface Project {
 const defaultProjects: Project[] = [
   {
     id: 1,
-    title: 'E-Commerce Platform',
-    description: 'A full-featured modern e-commerce platform built with React, Node.js, and MongoDB. Includes authentication, payment processing, and admin dashboard.',
-    image: 'https://images.unsplash.com/photo-1557821552-17105176677c?auto=format&fit=crop&w=800&q=80',
-    tags: ['React', 'Node.js', 'MongoDB', 'Stripe'],
-    links: { live: '#', github: '#' }
+    title: 'Pawn CRM',
+    description: 'Business CRM with real-time chat, voice calling, SMS, calendar scheduling, campaign management, role-based permissions, and live notifications.',
+    image: 'projects/pawncrm-dashboard.webp',
+    tags: ['Angular', 'TypeScript', 'Node.js', 'WebSockets', 'RBAC'],
+    links: { live: 'https://pawncrm.com/', github: '' }
   },
   {
     id: 2,
-    title: 'Crypto Dashboard',
-    description: 'Real-time cryptocurrency tracking dashboard with interactive charts, portfolio management, and market news integration.',
-    image: 'https://images.unsplash.com/photo-1605792657660-596af9009e82?auto=format&fit=crop&w=800&q=80',
-    tags: ['TypeScript', 'React', 'CoinGecko API'],
-    links: { live: '#', github: '#' }
+    title: 'Store-On-Board',
+    description: 'Responsive e-commerce administration dashboard with product and order management, bulk contact import, a drag-and-drop sales pipeline, and email campaign tooling.',
+    image: 'https://images.unsplash.com/photo-1557821552-17105176677c?auto=format&fit=crop&w=800&q=80',
+    tags: ['Angular', 'REST APIs', 'GrapesJS', 'EmailJS'],
+    links: { live: '', github: '' }
   },
   {
     id: 3,
-    title: 'Task Management App',
-    description: 'A collaborative task management tool with real-time updates, drag-and-drop boards, and team workspaces.',
+    title: 'Next.js Multi-Vendor E-Commerce Platform',
+    description: 'E-commerce platform built with Next.js, with complete vendor and admin systems for managing marketplace operations.',
     image: 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=800&q=80',
-    tags: ['Next.js', 'Prisma', 'PostgreSQL', 'Socket.io'],
-    links: { live: '#', github: '#' }
+    tags: ['Next.js', 'Multi-Vendor', 'Vendor System', 'Admin System'],
+    links: { live: '', github: '' }
+  },
+  {
+    id: 4,
+    title: 'Utherverse Presale',
+    description: 'Frontend delivery for a multi-chain token presale dApp supporting USDT, USDC, DAI, and ETH, with secure transaction handling. The live site presents membership packages, token access, and beta access.',
+    image: 'projects/utherverse-presale.png',
+    tags: ['Angular', 'web3.js', 'Ethereum', 'BNB Smart Chain', 'Solana'],
+    links: { live: 'https://utherverse_affiliate.nexusecosystem.io/', github: '' }
+  },
+  {
+    id: 5,
+    title: 'ElmonX NFT Marketplace',
+    description: 'Contributed Angular frontend features for a licensed NFT marketplace, including browsing, minting, and trading digital collectibles. ElmonX now showcases limited digital collectibles, drops, and auctions.',
+    image: 'projects/elmonx.png',
+    tags: ['Angular', 'NFT', 'Web3'],
+    links: { live: 'https://elmonx.com/', github: '' }
+  },
+  {
+    id: 6,
+    title: 'Med-Care Solutions LLC',
+    description: 'Website for a medical billing company that presents its revenue cycle management services for healthcare providers.',
+    image: 'projects/medcare-solutions.png',
+    tags: ['Healthcare', 'Medical Billing', 'Business Website'],
+    links: { live: 'https://medcaresolutionsllc.com/home', github: '' }
+  },
+  {
+    id: 7,
+    title: 'Umbrella Healthcare LLC',
+    description: 'Healthcare billing website focused on claim submissions, reimbursement, and revenue cycle services.',
+    image: 'projects/umbrella-healthcare.png',
+    tags: ['Healthcare', 'Medical Billing', 'Business Website'],
+    links: { live: 'https://umbrellahealthcarellc.com/', github: '' }
   }
 ];
+
+const getProjectImage = (image: string) => image.startsWith('http')
+  ? image
+  : `${import.meta.env.BASE_URL}${image.replace(/^\/+/, '')}`;
+
+const hasProjectLink = (project: Project) =>
+  [project.links.live, project.links.github].some((link) => link && link.trim() !== '#' );
+
+const sortProjectsWithLinksFirst = (items: Project[]) =>
+  [...items].sort((a, b) => Number(hasProjectLink(b)) - Number(hasProjectLink(a)));
 
 const ProjectsSection = () => {
   const { content: globalContent, updateContent } = useContent();
@@ -45,19 +87,21 @@ const ProjectsSection = () => {
   const [isEditing, setIsEditing] = useState(false);
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
 
-  const projects: Project[] = globalContent.projects && globalContent.projects.length > 0
-    ? globalContent.projects
-    : defaultProjects;
+  const projects = sortProjectsWithLinksFirst(
+    globalContent.projects && globalContent.projects.length > 0
+      ? globalContent.projects
+      : defaultProjects
+  );
 
   const [editProjects, setEditProjects] = useState<Project[]>(projects);
 
   useEffect(() => {
     setIsAdmin(localStorage.getItem('portfolio_admin') === 'true');
-    setEditProjects(
+    setEditProjects(sortProjectsWithLinksFirst(
       globalContent.projects && globalContent.projects.length > 0
         ? globalContent.projects
         : defaultProjects
-    );
+    ));
   }, [globalContent.projects]);
 
   const handleSave = async () => {
@@ -179,7 +223,7 @@ const ProjectsSection = () => {
                 </div>
               ) : (
                 <>
-                  <img src={project.image} alt={project.title} className="project-img" />
+                  <img src={getProjectImage(project.image)} alt={project.title} className="project-img" />
                   {/* Hover overlay only in non-edit mode, no click needed — modal handles it */}
                   <div className="project-overlay">
                     <div className="project-lighthouse">
@@ -269,7 +313,7 @@ const ProjectsSection = () => {
             <button className="project-modal__close" onClick={() => setSelectedProject(null)}>
               <X size={20} />
             </button>
-            <img src={selectedProject.image} alt={selectedProject.title} className="project-modal__img" />
+            <img src={getProjectImage(selectedProject.image)} alt={selectedProject.title} className="project-modal__img" />
             <h3 className="project-modal__title">{selectedProject.title}</h3>
             <p className="project-modal__desc">{selectedProject.description}</p>
             <div className="project-modal__tags">
@@ -286,24 +330,28 @@ const ProjectsSection = () => {
                 Read Case Study
               </button>
               <div className="project-modal__links">
-                <a 
-                  href={selectedProject.links.live} 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="btn-coral"
-                  aria-label={`View live demo of ${selectedProject.title}`}
-                >
-                  <ExternalLink size={16} /> Live Demo
-                </a>
-                <a 
-                  href={selectedProject.links.github} 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="btn-outline-pill"
-                  aria-label={`View GitHub repository for ${selectedProject.title}`}
-                >
-                  <Github size={16} /> Source
-                </a>
+                {selectedProject.links.live && selectedProject.links.live !== '#' && (
+                  <a
+                    href={selectedProject.links.live}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-coral"
+                    aria-label={`View live project ${selectedProject.title}`}
+                  >
+                    <ExternalLink size={16} /> Live Project
+                  </a>
+                )}
+                {selectedProject.links.github && selectedProject.links.github !== '#' && (
+                  <a
+                    href={selectedProject.links.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-outline-pill"
+                    aria-label={`View GitHub repository for ${selectedProject.title}`}
+                  >
+                    <Github size={16} /> Source
+                  </a>
+                )}
               </div>
             </div>
           </div>

@@ -26,7 +26,7 @@
 .skills-grid {
   flex: 1;
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 16px;
 }
 
@@ -68,6 +68,12 @@
   object-fit: contain;
 }
 
+.skill-icon-fallback {
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
 .skill-name {
   font-family: var(--font-sans);
   font-size: 0.82rem;
@@ -94,7 +100,7 @@
     gap: 50px;
   }
   .skills-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
   }
 }
 

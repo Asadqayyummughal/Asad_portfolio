@@ -42,8 +42,8 @@ const Sidebar = () => {
 
   const handleDownloadCV = () => {
     const link = document.createElement('a');
-    link.href = '/resume.pdf';
-    link.download = 'WebDev_Resume.pdf';
+    link.href = `${import.meta.env.BASE_URL}Asad_Qayyum_Resume_fullStack.pdf`;
+    link.download = 'Asad_Qayyum_Resume_fullStack.pdf';
     link.click();
   };
 
@@ -52,7 +52,7 @@ const Sidebar = () => {
       <header className={`topnav ${scrolled ? 'topnav--scrolled' : ''}`}>
         {/* Logo */}
         <div className="topnav__logo animate-fade-in" onClick={() => handleNavClick('home')} aria-label="Go to home">
-          <img src={`${import.meta.env.BASE_URL}logo.png`} alt="Asad Janjua Logo" className="logo-img" />
+          <img src={`${import.meta.env.BASE_URL}logo.png`} alt="Asad Qayyum Logo" className="logo-img" />
         </div>
 
         {/* Nav Links */}

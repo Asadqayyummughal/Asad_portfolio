@@ -1,5 +1,5 @@
 import './HeroSection.css';
-import { ArrowRight, Github, Linkedin, Twitter, Edit, Save, X } from 'lucide-react';
+import { ArrowRight, Linkedin, Mail, Phone, Edit, Save, X } from 'lucide-react';
 import { useState, useEffect } from 'react';
 import { useContent } from '../contexts/ContentContext';
 
@@ -9,11 +9,11 @@ const HeroSection = () => {
   const [isEditing, setIsEditing] = useState(false);
   
   const defaultHero = {
-    eyebrow: 'Full Stack Developer',
-    headline: 'Asad Ali\nJanjua',
-    sub: 'Passionate about building scalable, robust, and user-friendly web applications with 5+ years of experience.',
-    roleTitle: 'Full Stack\nWeb Developer',
-    name: 'Asad Ali Janjua'
+    eyebrow: 'Senior Angular Developer | Full Stack (MEAN) | Web3',
+    headline: 'Asad\nQayyum',
+    sub: 'Full-stack developer with 5 years of experience building enterprise web applications, CRM platforms, e-commerce dashboards, and decentralized apps.',
+    roleTitle: 'Full Stack\nDeveloper',
+    name: 'Asad Qayyum'
   };
 
   const content = { ...defaultHero, ...(globalContent.hero || {}) };
@@ -105,9 +105,9 @@ const HeroSection = () => {
 
         {/* Social links */}
         <div className="hero-socials animate-fade-in reveal-on-scroll" style={{ animationDelay: '0.7s' }}>
-          <a href="#" className="hero-social-link" aria-label="GitHub"><Github size={18} /></a>
-          <a href="#" className="hero-social-link" aria-label="LinkedIn"><Linkedin size={18} /></a>
-          <a href="#" className="hero-social-link" aria-label="Twitter"><Twitter size={18} /></a>
+          <a href="https://linkedin.com/in/asad-mughal-5a75a4189" target="_blank" rel="noopener noreferrer" className="hero-social-link" aria-label="LinkedIn"><Linkedin size={18} /></a>
+          <a href="mailto:asadqayyum582@gmail.com" className="hero-social-link" aria-label="Email"><Mail size={18} /></a>
+          <a href="tel:+923488131480" className="hero-social-link" aria-label="Phone"><Phone size={18} /></a>
         </div>
       </div>
 

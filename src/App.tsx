@@ -120,9 +120,9 @@ function App() {
             <span 
               className="site-footer__logo" 
               onClick={handleLogoClick}
-              title="© Asad Ali Janjua"
+              title="© Asad Qayyum"
             >
-              Asad Ali Janjua
+              Asad Qayyum
             </span>
             <p className="site-footer__copy">© 2024 · Full Stack Web Developer · All Rights Reserved</p>
             <div className="site-footer__line" />

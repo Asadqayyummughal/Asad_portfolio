@@ -6,27 +6,27 @@ import { useContent } from '../contexts/ContentContext';
 const defaultExperiences = [
   {
     id: 1,
-    role: 'Senior Frontend Developer',
-    company: 'Tech Corp',
-    period: '2022 – Present',
-    description: 'Led the development of a complex enterprise web application using React and TypeScript. Improved performance by 40% and mentored junior developers.',
-    technologies: ['React', 'TypeScript', 'Redux', 'Node.js']
+    role: 'Senior Angular Developer',
+    company: 'TeckWalks',
+    period: 'Nov 2024 – Present',
+    description: 'Built Pawn CRM with real-time chat, voice calling, SMS, scheduling, campaign tools, role-based permissions, and live notifications. Delivered Store-On-Board, a responsive e-commerce admin dashboard, and contributed Node.js APIs with JWT authentication and Joi validation.',
+    technologies: ['Angular', 'TypeScript', 'Node.js', 'WebSockets', 'JWT', 'Joi']
   },
   {
     id: 2,
-    role: 'Full Stack Engineer',
-    company: 'Digital Solutions Inc.',
-    period: '2019 – 2022',
-    description: 'Developed scalable microservices and responsive front-end interfaces. Integrated blockchain technologies for secure data storage.',
-    technologies: ['Angular', 'Node.js', 'MongoDB', 'Solidity']
+    role: 'Angular Developer',
+    company: 'Vizz Web Solutions',
+    period: 'Jan 2022 – Oct 2024',
+    description: 'Developed dApps for Ethereum, BNB Smart Chain, and Solana, including a multi-chain token presale and NFT marketplace features. Built Node.js/Express APIs and an affiliate referral system, and used NgRx for state management.',
+    technologies: ['Angular', 'NgRx', 'Node.js', 'Express.js', 'MongoDB', 'web3.js', 'wagmi']
   },
   {
     id: 3,
-    role: 'Web Developer',
-    company: 'Creative Agency',
-    period: '2017 – 2019',
-    description: 'Created highly interactive and visually appealing marketing websites for various clients using modern web technologies.',
-    technologies: ['JavaScript', 'SCSS', 'HTML5', 'CSS3']
+    role: 'Associate Software Engineer',
+    company: 'Cloud Tek',
+    period: 'Oct 2021 – May 2022',
+    description: 'Built responsive Angular interfaces and MVP backend features, including CRUD workflows with authorization for internal applications.',
+    technologies: ['Angular', 'JavaScript', 'Node.js', 'REST APIs']
   }
 ];
 

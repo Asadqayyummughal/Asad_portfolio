@@ -2,20 +2,17 @@ import { useState, useEffect } from "react";
 import "./ContactSection.css";
 import { Mail, Phone, MapPin, Send, Edit, Save, X } from "lucide-react";
 import emailjs from "@emailjs/browser";
-import { useFirebaseContent } from "../contexts/FirebaseContentContext";
+import { useContent } from "../contexts/ContentContext";
 
 const ContactSection = () => {
-  const {
-    content: globalContent,
-    updateContent,
-  } = useFirebaseContent();
+  const { content: globalContent, updateContent } = useContent();
   const [isAdmin, setIsAdmin] = useState(false);
   const [isEditing, setIsEditing] = useState(false);
 
   const defaultContact = {
     email: "asadqayyum582@gmail.com",
-    phone: "+92 3488131480",
-    location: "San Francisco, CA",
+    phone: "+92 348 813 1480",
+    location: "Islamabad, Pakistan",
   };
 
   const content = { ...defaultContact, ...(globalContent.contact || {}) };

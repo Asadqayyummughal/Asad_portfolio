@@ -2,12 +2,12 @@ import React from 'react'
 import ReactDOM from 'react-dom/client'
 import App from './App.tsx'
 import './index.css'
-import { FirebaseContentProvider } from './contexts/FirebaseContentContext.tsx'
+import { ContentProvider } from './contexts/ContentContext.tsx'
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
-    <FirebaseContentProvider>
+    <ContentProvider>
       <App />
-    </FirebaseContentProvider>
+    </ContentProvider>
   </React.StrictMode>,
 )
