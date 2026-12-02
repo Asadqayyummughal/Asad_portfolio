@@ -8,6 +8,7 @@ interface Testimonial {
   role: string;
   content: string;
   avatar: string;
+  verified?: boolean;
 }
 
 const TestimonialsSection = () => {
@@ -113,7 +114,7 @@ const TestimonialsSection = () => {
               <div className="tcard-author-info">
                 <p className="tcard-name">
                   {t.name}
-                  {(t as any).verified && (
+                  {t.verified && (
                     <span className="verified-badge" title="Verified Client">
                       <Check size={12} />
                     </span>

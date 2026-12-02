@@ -11,6 +11,9 @@ target/
 *.log
 
 # Environment variables
+.env
+.env.*
+!.env.example
 
 # IDE files
 .idea/

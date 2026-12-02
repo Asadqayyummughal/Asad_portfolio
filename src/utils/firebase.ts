@@ -1,6 +1,6 @@
 // Firebase configuration and initialization
 import { initializeApp, getApps } from 'firebase/app';
-import { getFirestore, collection, doc, setDoc, getDoc, getDocs, updateDoc } from 'firebase/firestore';
+import { getFirestore, collection, doc, setDoc, getDoc, getDocs } from 'firebase/firestore';
 
 // Firebase config
 const firebaseConfig = {
@@ -87,24 +87,6 @@ export const addTestimonial = async (testimonial: any) => {
     return true;
   } catch (error) {
     console.error('Error adding testimonial:', error);
-    throw error;
-  }
-};
-
-// Contact form submissions collection
-const contactSubmissionsCollection = collection(db, 'contact_submissions');
-
-// Submit contact form
-export const submitContactForm = async (data: any) => {
-  try {
-    const docRef = doc(contactSubmissionsCollection);
-    await setDoc(docRef, {
-      ...data,
-      timestamp: new Date().toISOString()
-    });
-    return true;
-  } catch (error) {
-    console.error('Error submitting contact form:', error);
     throw error;
   }
 };

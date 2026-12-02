@@ -1,5 +1,5 @@
 import { createContext, useContext, useState, useEffect, ReactNode } from 'react';
-import { getAllContent, updateContentSection, submitContactForm, getAllTestimonials, addTestimonial } from '../utils/firebase';
+import { getAllContent, updateContentSection, getAllTestimonials, addTestimonial } from '../utils/firebase';
 
 type ContentType = {
   hero?: { eyebrow: string; headline: string; sub: string; roleTitle: string; name: string };
@@ -14,7 +14,6 @@ interface ContentContextType {
   content: ContentType;
   testimonials: any[];
   updateContent: (section: string, data: any) => Promise<void>;
-  submitContact: (data: any) => Promise<boolean>;
   addTestimonial: (testimonial: any) => Promise<boolean>;
   isLoading: boolean;
 }
@@ -60,15 +59,6 @@ export const FirebaseContentProvider = ({ children }: { children: ReactNode }) =
     }
   };
 
-  const submitContact = async (data: any) => {
-    try {
-      return await submitContactForm(data);
-    } catch (error) {
-      console.error('Failed to submit contact form:', error);
-      throw error;
-    }
-  };
-
   const addNewTestimonial = async (testimonial: any) => {
     try {
       const result = await addTestimonial(testimonial);
@@ -88,7 +78,6 @@ export const FirebaseContentProvider = ({ children }: { children: ReactNode }) =
       content, 
       testimonials, 
       updateContent, 
-      submitContact,
       addTestimonial: addNewTestimonial,
       isLoading 
     }}>
