@@ -39,7 +39,10 @@ const TestimonialsSection = () => {
   };
 
   useEffect(() => {
-    fetchTestimonials();
+    void fetchTestimonials();
+    const refreshApprovedTestimonials = () => void fetchTestimonials();
+    window.addEventListener('portfolio-testimonials-updated', refreshApprovedTestimonials);
+    return () => window.removeEventListener('portfolio-testimonials-updated', refreshApprovedTestimonials);
   }, []);
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -62,14 +65,10 @@ const TestimonialsSection = () => {
       });
       
       if (res.ok) {
-        setSubmitMessage('Thank you! Your testimonial has been added.');
+        setSubmitMessage('Thanks! Your testimonial was sent for review and will appear after approval.');
         setName('');
         setEmail('');
         setContent('');
-        // Add a tiny delay to ensure the server has finished writing to disk
-        setTimeout(() => {
-          fetchTestimonials();
-        }, 100);
       } else {
         const errorData = await res.json();
         setSubmitMessage(errorData.error || 'Failed to add testimonial.');
@@ -129,6 +128,7 @@ const TestimonialsSection = () => {
       {/* Add Testimonial Form */}
       <div className="testimonial-form-container animate-fade-in-up reveal-on-scroll" style={{ animationDelay: '0.5s' }}>
         <h3 className="testimonial-form-title">Leave a Testimonial</h3>
+        <p className="testimonial-review-note">Every submission is reviewed before it appears on the portfolio.</p>
         <form className="testimonial-form" onSubmit={handleSubmit}>
           <div className="testimonial-form-row">
             <input 

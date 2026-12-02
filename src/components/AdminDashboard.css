@@ -110,3 +110,89 @@
 .w-full {
   width: 100%;
 }
+
+.admin-modal--reviews {
+  max-width: 720px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.admin-testimonial-reviews {
+  margin: 24px 0;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg-light);
+}
+
+.admin-testimonial-reviews h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  color: var(--dark);
+  font-size: 1rem;
+}
+
+.admin-review-message,
+.admin-review-empty {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.admin-pending-testimonial {
+  margin-top: 12px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg-white);
+}
+
+.admin-pending-testimonial__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.admin-pending-testimonial__meta strong {
+  color: var(--dark);
+}
+
+.admin-pending-testimonial > p {
+  margin: 12px 0;
+  color: var(--dark-muted);
+  line-height: 1.6;
+}
+
+.admin-pending-testimonial__actions {
+  display: flex;
+  gap: 10px;
+}
+
+.admin-pending-testimonial__actions .admin-action-btn {
+  padding: 8px 12px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.admin-action-btn--approve {
+  border-color: #2e9b68;
+  color: #23794f;
+}
+
+.admin-pending-testimonial__actions .admin-action-btn:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+@media (max-width: 600px) {
+  .admin-modal--reviews {
+    padding: 28px 18px;
+  }
+
+  .admin-pending-testimonial__actions {
+    flex-direction: column;
+  }
+}
