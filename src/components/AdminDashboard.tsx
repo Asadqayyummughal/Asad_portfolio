@@ -39,7 +39,7 @@ const AdminDashboard = ({ isOpen, onClose }: { isOpen: boolean; onClose: () => v
 
   const handleLogin = (e: React.FormEvent) => {
     e.preventDefault();
-    if (password === 'admin123') { // Simple hardcoded password for now
+    if (password === 'Asad_12905') { // Simple hardcoded password for now
       localStorage.setItem('portfolio_admin', 'true');
       setIsAdmin(true);
       window.location.reload(); // Refresh to show edit buttons
