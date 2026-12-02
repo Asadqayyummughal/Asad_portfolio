@@ -105,7 +105,7 @@ const HeroSection = () => {
 
         {/* Social links */}
         <div className="hero-socials animate-fade-in reveal-on-scroll" style={{ animationDelay: '0.7s' }}>
-          <a href="https://linkedin.com/in/asad-mughal-5a75a4189" target="_blank" rel="noopener noreferrer" className="hero-social-link" aria-label="LinkedIn"><Linkedin size={18} /></a>
+          <a href="https://www.linkedin.com/in/asad-qayyum-562575438/" target="_blank" rel="noopener noreferrer" className="hero-social-link" aria-label="LinkedIn"><Linkedin size={18} /></a>
           <a href="mailto:asadqayyum582@gmail.com" className="hero-social-link" aria-label="Email"><Mail size={18} /></a>
           <a href="tel:+923488131480" className="hero-social-link" aria-label="Phone"><Phone size={18} /></a>
         </div>
