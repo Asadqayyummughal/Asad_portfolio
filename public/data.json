@@ -1,9 +1,9 @@
 {
   "content": {
     "hero": {
-      "eyebrow": "Senior Angular Developer | Full Stack (MEAN) | Web3",
-      "headline": "Asad\nQayyum",
-      "sub": "Full-stack developer with 5+ years of experience building Angular CRM and commerce platforms, multi-chain dApps, and Next.js marketplaces with complete vendor and admin systems.",
+      "eyebrow": "Full-Stack JavaScript & Web3 Developer ? 6 Years Experience",
+      "headline": "I Build Scalable SaaS Platforms & Business Web Applications",
+      "sub": "I build CRM systems, SaaS platforms, dashboards, and blockchain dApps across the MEAN/MERN stacks and Next.js. My Web3 frontend work includes wallet-connected experiences, token presales, and NFT marketplaces using wagmi, web3.js, and ethers.js. I help businesses turn ideas into reliable, production-ready software.",
       "roleTitle": "Full Stack\nDeveloper",
       "name": "Asad Qayyum"
     },
@@ -69,15 +69,29 @@
         "image": "projects/pawncrm-dashboard.webp",
         "tags": [
           "Angular",
-          "TypeScript",
           "Node.js",
+          "MongoDB",
           "WebSockets",
-          "RBAC"
+          "RBAC",
+          "Twilio",
+          "Zoom",
+          "SendGrid"
         ],
         "links": {
           "live": "https://pawncrm.com/",
           "github": ""
-        }
+        },
+        "overview": "A business management CRM that brings customer relationships, team workflows, and communication tools into one platform.",
+        "features": [
+          "Real-time chat and notifications.",
+          "Voice calling and SMS integrations.",
+          "Role-based access control and configurable permissions.",
+          "Bulk contact import and management.",
+          "Email campaigns and outreach tools.",
+          "Calendar scheduling and meeting management.",
+          "Kanban sales pipeline and task workflows."
+        ],
+        "contribution": "Built CRM modules across the Angular frontend and Node.js API layer, including communication workflows, contact and campaign management, configurable role permissions, and real-time notifications. Implemented authenticated API flows and helped connect integrated business tools."
       },
       {
         "id": 2,
@@ -86,6 +100,8 @@
         "image": "https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=800&q=80",
         "tags": [
           "Angular",
+          "Node.js",
+          "MongoDB",
           "REST APIs",
           "GrapesJS",
           "EmailJS"
@@ -93,7 +109,15 @@
         "links": {
           "live": "",
           "github": ""
-        }
+        },
+        "overview": "An operations dashboard for managing products, orders, contacts, and sales activity for an online business.",
+        "features": [
+          "Product and order management.",
+          "CSV contact import.",
+          "Drag-and-drop Kanban sales pipeline.",
+          "Email campaign tooling."
+        ],
+        "contribution": "Delivered Angular dashboard workflows for product and order operations, bulk contact importing, and visual sales pipeline management. Contributed Node.js API functionality and connected campaign tooling."
       },
       {
         "id": 3,
@@ -102,14 +126,22 @@
         "image": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=800&q=80",
         "tags": [
           "Next.js",
-          "Multi-Vendor",
-          "Vendor System",
-          "Admin System"
+          "React",
+          "Node.js",
+          "MongoDB",
+          "Multi-vendor"
         ],
         "links": {
           "live": "",
           "github": ""
-        }
+        },
+        "overview": "A multi-vendor commerce platform with separate operational experiences for marketplace administrators and vendors.",
+        "features": [
+          "Vendor and administrator workspaces.",
+          "Marketplace product and order workflows.",
+          "Role-specific management experiences."
+        ],
+        "contribution": "Developed the Next.js application experience and marketplace workflows spanning vendor and administrator needs. The implementation focused on clear operational interfaces and maintainable commerce flows."
       },
       {
         "id": 4,
@@ -119,6 +151,7 @@
         "tags": [
           "Angular",
           "web3.js",
+          "ethers.js",
           "Ethereum",
           "BNB Smart Chain",
           "Solana"
@@ -126,7 +159,15 @@
         "links": {
           "live": "https://utherverse_affiliate.nexusecosystem.io/",
           "github": ""
-        }
+        },
+        "overview": "A Web3 membership presale experience for the Utherverse metaverse, presenting membership packages, token access, and beta access.",
+        "features": [
+          "Membership package discovery.",
+          "Multi-token presale purchase flow.",
+          "Wallet and blockchain transaction interactions.",
+          "Affiliate program information and onboarding."
+        ],
+        "contribution": "Built frontend features for the presale experience, connecting purchase and wallet interactions to supported blockchain flows and presenting membership options. Focused on transaction feedback and making a complex Web3 journey understandable to users."
       },
       {
         "id": 5,
@@ -135,13 +176,23 @@
         "image": "projects/elmonx.png",
         "tags": [
           "Angular",
+          "wagmi",
+          "web3.js",
+          "ethers.js",
           "NFT",
           "Web3"
         ],
         "links": {
           "live": "https://elmonx.com/",
           "github": ""
-        }
+        },
+        "overview": "A digital collectibles marketplace for browsing limited releases and interacting with collectible drops.",
+        "features": [
+          "Browse collectibles and limited editions.",
+          "Explore drops, collections, and marketplace listings.",
+          "NFT minting and trading experiences."
+        ],
+        "contribution": "Contributed Angular frontend features for marketplace browsing, minting, and trading flows. Worked on Web3-connected user journeys that connect collectible discovery with blockchain interactions."
       },
       {
         "id": 6,
@@ -156,7 +207,14 @@
         "links": {
           "live": "https://medcaresolutionsllc.com/home",
           "github": ""
-        }
+        },
+        "overview": "A business website introducing medical billing and revenue cycle management services to healthcare providers.",
+        "features": [
+          "Service information and business positioning.",
+          "Responsive pages for prospective clients.",
+          "Contact and inquiry pathways."
+        ],
+        "contribution": "Built and refined the website frontend to present services clearly, guide prospective clients through the content, and support responsive browsing."
       },
       {
         "id": 7,
@@ -171,7 +229,73 @@
         "links": {
           "live": "https://umbrellahealthcarellc.com/",
           "github": ""
-        }
+        },
+        "overview": "A healthcare billing website focused on claims, reimbursement, and revenue cycle services.",
+        "features": [
+          "Healthcare billing service information.",
+          "Responsive business pages.",
+          "Clear paths for prospective clients to get in touch."
+        ],
+        "contribution": "Developed the user-facing website experience, organizing service information into a clear responsive layout and supporting client inquiry journeys."
+      },
+      {
+        "id": 8,
+        "title": "ShopZone - MEAN Stack Multi-Vendor Marketplace",
+        "description": "A multi-vendor e-commerce platform with a customer storefront and a comprehensive admin portal for managing marketplace operations.",
+        "image": "projects/shopzone/storefront-homepage.png",
+        "tags": [
+          "MongoDB",
+          "Express.js",
+          "Angular",
+          "Node.js",
+          "MEAN Stack",
+          "RBAC"
+        ],
+        "links": {
+          "live": "",
+          "github": ""
+        },
+        "overview": "A multi-vendor commerce platform combining a customer-facing storefront with an administration portal for overseeing products, orders, users, vendors, stores, and marketplace settings.",
+        "features": [
+          "Customer storefront with product discovery, search, featured collections, and shopping cart entry points.",
+          "Admin dashboard summarizing revenue, orders, products, and users.",
+          "Catalog administration for products and categories.",
+          "Marketplace operations for orders, users, vendors, stores, coupons, and shipments.",
+          "Roles and permissions interface for access control.",
+          "Global notification broadcast interface for connected users.",
+          "Dark and light themes across the admin portal."
+        ],
+        "contribution": "Built the marketplace using the MEAN stack, developing the customer storefront and admin portal. Implemented the product and marketplace management interfaces, dashboard views, notification tools, and role and permission workflows, connecting the Angular application with the Node.js and Express backend and MongoDB data.",
+        "gallery": [
+          {
+            "image": "projects/shopzone/storefront-homepage.png",
+            "label": "Customer storefront homepage"
+          },
+          {
+            "image": "projects/shopzone/admin-dashboard.png",
+            "label": "Admin dashboard"
+          },
+          {
+            "image": "projects/shopzone/products-empty-dark.png",
+            "label": "Product management in dark theme"
+          },
+          {
+            "image": "projects/shopzone/products-empty-light.png",
+            "label": "Product management in light theme"
+          },
+          {
+            "image": "projects/shopzone/products-loading.png",
+            "label": "Product list loading state"
+          },
+          {
+            "image": "projects/shopzone/roles-permissions.png",
+            "label": "Roles and permissions management"
+          },
+          {
+            "image": "projects/shopzone/admin-notifications.png",
+            "label": "Admin notification broadcast"
+          }
+        ]
       }
     ]
   },

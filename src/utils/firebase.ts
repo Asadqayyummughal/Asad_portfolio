@@ -1,6 +1,6 @@
 // Firebase configuration and initialization
 import { initializeApp, getApps } from 'firebase/app';
-import { getFirestore, collection, doc, setDoc, getDoc, getDocs } from 'firebase/firestore';
+import { getFirestore, collection, doc, setDoc, getDoc, getDocs, addDoc, serverTimestamp } from 'firebase/firestore';
 
 // Firebase config
 const firebaseConfig = {
@@ -87,6 +87,25 @@ export const addTestimonial = async (testimonial: any) => {
     return true;
   } catch (error) {
     console.error('Error adding testimonial:', error);
+    throw error;
+  }
+};
+
+// Save a durable copy of each contact request in Firestore as a delivery backup.
+export const addContactSubmission = async (submission: {
+  name: string;
+  email: string;
+  subject: string;
+  message: string;
+}) => {
+  try {
+    await addDoc(collection(db, 'contact_submissions'), {
+      ...submission,
+      submittedAt: serverTimestamp(),
+    });
+    return true;
+  } catch (error) {
+    console.error('Error saving contact submission:', error);
     throw error;
   }
 };

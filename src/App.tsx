@@ -3,6 +3,7 @@ import './App.css';
 import Sidebar from './components/Sidebar';
 import HeroSection from './components/HeroSection';
 import SkillsSection from './components/SkillsSection';
+import ServicesSection from './components/ServicesSection';
 import ExperienceSection from './components/ExperienceSection';
 import ProjectsSection from './components/ProjectsSection';
 import StatsSection from './components/StatsSection';
@@ -43,6 +44,7 @@ function App() {
     const observeElements = () => {
       const elements = document.querySelectorAll('.reveal-on-scroll:not(.is-observed)');
       elements.forEach(el => {
+        if (el.closest('#testimonials')) return;
         observer.observe(el);
         el.classList.add('is-observed'); // Mark as observed so we don't re-observe
       });
@@ -98,7 +100,7 @@ function App() {
         <div className="curtain__panel curtain__panel--left" />
         <div className="curtain__panel curtain__panel--right" />
         <div className="curtain__logo">
-          <img src={`${import.meta.env.BASE_URL}logo.png`} alt="Logo" className="curtain-logo-img" />
+          <img src={`${import.meta.env.BASE_URL}logo.png`} alt="Asad Qayyum — Full-Stack Developer" className="curtain-logo-img" />
         </div>
       </div>
 
@@ -107,6 +109,7 @@ function App() {
       <Sidebar />
       <main className="main-content">
         <HeroSection />
+        <ServicesSection />
         <SkillsSection />
         <ExperienceSection />
         <ProjectsSection />

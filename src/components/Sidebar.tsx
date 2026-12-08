@@ -4,6 +4,7 @@ import { Download, Menu, X } from 'lucide-react';
 
 const navItems = [
   { id: 'home', label: 'Home' },
+  { id: 'services', label: 'Services' },
   { id: 'skills', label: 'Skills' },
   { id: 'experience', label: 'Experience' },
   { id: 'projects', label: 'Projects' },

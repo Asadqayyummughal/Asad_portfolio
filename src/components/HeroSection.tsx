@@ -9,9 +9,9 @@ const HeroSection = () => {
   const [isEditing, setIsEditing] = useState(false);
   
   const defaultHero = {
-    eyebrow: 'Senior Angular Developer | Full Stack (MEAN) | Web3',
-    headline: 'Asad\nQayyum',
-    sub: 'Full-stack developer with 5+ years of experience building Angular CRM and commerce platforms, multi-chain dApps, and Next.js marketplaces with complete vendor and admin systems.',
+    eyebrow: 'Full-Stack JavaScript & Web3 Developer · 6 Years Experience',
+    headline: 'I Build Scalable SaaS Platforms & Business Web Applications',
+    sub: "I build CRM systems, SaaS platforms, dashboards, and blockchain dApps across the MEAN/MERN stacks and Next.js. My Web3 frontend work includes wallet-connected experiences, token presales, and NFT marketplaces using wagmi, web3.js, and ethers.js. I help businesses turn ideas into reliable, production-ready software.",
     roleTitle: 'Full Stack\nDeveloper',
     name: 'Asad Qayyum'
   };
@@ -152,12 +152,21 @@ const HeroSection = () => {
 
           <div className="hero-right__actions">
             <button className="btn-pill" onClick={scrollToProjects}>
-              View My Work <ArrowRight size={16} />
+              View Case Studies <ArrowRight size={16} />
             </button>
             <button className="btn-pill btn-pill--ghost" onClick={scrollToContact}>
-              Contact Me
+              Discuss Your Project
+            </button>
+            <button className="btn-pill btn-pill--ghost" onClick={scrollToProjects}>
+              Web3 &amp; Blockchain
             </button>
           </div>
+
+          <ul className="hero-tech-stack" aria-label="Technologies">
+            {['Angular', 'React', 'Next.js', 'Node.js', 'MongoDB'].map((technology) => (
+              <li key={technology}>{technology}</li>
+            ))}
+          </ul>
           
           {isAdmin && (
             <div className="admin-edit-control animate-fade-in">

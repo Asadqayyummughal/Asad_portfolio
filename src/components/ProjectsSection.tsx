@@ -10,6 +10,10 @@ interface Project {
   image: string;
   tags: string[];
   links: { live: string; github: string };
+  overview?: string;
+  features?: string[];
+  contribution?: string;
+  gallery?: Array<{ image: string; label: string }>;
 }
 
 const defaultProjects: Project[] = [
@@ -68,6 +72,26 @@ const defaultProjects: Project[] = [
     image: 'projects/umbrella-healthcare.png',
     tags: ['Healthcare', 'Medical Billing', 'Business Website'],
     links: { live: 'https://umbrellahealthcarellc.com/', github: '' }
+  },
+  {
+    id: 8,
+    title: 'ShopZone — MEAN Stack Multi-Vendor Marketplace',
+    description: 'A multi-vendor e-commerce platform with a customer storefront and a comprehensive admin portal for managing marketplace operations.',
+    image: 'projects/shopzone/storefront-homepage.png',
+    tags: ['MongoDB', 'Express.js', 'Angular', 'Node.js', 'MEAN Stack', 'RBAC'],
+    links: { live: '', github: '' },
+    overview: 'A multi-vendor commerce platform combining a customer-facing storefront with an administration portal for overseeing products, orders, users, vendors, stores, and marketplace settings.',
+    features: ['Customer storefront with product discovery, search, featured collections, and shopping cart entry points.', 'Admin dashboard summarizing revenue, orders, products, and users.', 'Catalog administration for products and categories.', 'Marketplace operations for orders, users, vendors, stores, coupons, and shipments.', 'Roles and permissions interface for access control.', 'Global notification broadcast interface for connected users.', 'Dark and light themes across the admin portal.'],
+    contribution: 'Built the marketplace using the MEAN stack, developing the customer storefront and admin portal. Implemented the product and marketplace management interfaces, dashboard views, notification tools, and role and permission workflows, connecting the Angular application with the Node.js and Express backend and MongoDB data.',
+    gallery: [
+      { image: 'projects/shopzone/storefront-homepage.png', label: 'Customer storefront homepage' },
+      { image: 'projects/shopzone/admin-dashboard.png', label: 'Admin dashboard' },
+      { image: 'projects/shopzone/products-empty-dark.png', label: 'Product management in dark theme' },
+      { image: 'projects/shopzone/products-empty-light.png', label: 'Product management in light theme' },
+      { image: 'projects/shopzone/products-loading.png', label: 'Product list loading state' },
+      { image: 'projects/shopzone/roles-permissions.png', label: 'Roles and permissions management' },
+      { image: 'projects/shopzone/admin-notifications.png', label: 'Admin notification broadcast' }
+    ]
   }
 ];
 
@@ -316,18 +340,48 @@ const ProjectsSection = () => {
             <img src={getProjectImage(selectedProject.image)} alt={selectedProject.title} className="project-modal__img" />
             <h3 className="project-modal__title">{selectedProject.title}</h3>
             <p className="project-modal__desc">{selectedProject.description}</p>
+            <h4 className="project-modal__technology-label">Technology</h4>
             <div className="project-modal__tags">
               {selectedProject.tags.map((tag, i) => (
                 <span key={i} className="project-tag">{tag}</span>
               ))}
             </div>
             <div className="project-modal__actions">
+              <div className="project-case-study">
+                <h4>Project overview</h4>
+                <p>{selectedProject.overview || selectedProject.description}</p>
+                {selectedProject.features?.length ? (
+                  <>
+                    <h4>Key features</h4>
+                    <ul>{selectedProject.features.map((feature, index) => <li key={index}>{feature}</li>)}</ul>
+                  </>
+                ) : null}
+                {selectedProject.contribution && (
+                  <>
+                    <h4>My contribution</h4>
+                    <p>{selectedProject.contribution}</p>
+                  </>
+                )}
+                {selectedProject.gallery?.length ? (
+                  <>
+                    <h4>Project screenshots</h4>
+                    <div className="project-case-study__gallery">
+                      {selectedProject.gallery.map((item) => (
+                        <figure key={item.image}>
+                          <img src={getProjectImage(item.image)} alt={item.label} loading="lazy" />
+                          <figcaption>{item.label}</figcaption>
+                        </figure>
+                      ))}
+                    </div>
+                  </>
+                ) : null}
+              </div>
               <button 
-                className="btn-pill" 
+                className="btn-pill project-modal__close-study" 
                 style={{ width: '100%', justifyContent: 'center' }}
-                onClick={() => alert('Case Study feature coming soon! Contact for a deep dive.')}
+                onClick={() => setSelectedProject(null)}
               >
-                Read Case Study
+                Close Case Study
               </button>
               <div className="project-modal__links">
                 {selectedProject.links.live && selectedProject.links.live !== '#' && (
