@@ -14,12 +14,7 @@ interface Testimonial {
 
 const TestimonialsSection = () => {
   const sectionRef = useRef<HTMLElement>(null);
-  const [name, setName] = useState("");
-  const [email, setEmail] = useState("");
-  const [content, setContent] = useState("");
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [submitMessage, setSubmitMessage] = useState("");
-  const displayedTestimonials: Testimonial[] = [
+  const [displayedTestimonials, setTestimonials] = useState<Testimonial[]>([
     {
       id: -1,
       name: "Daniel Roberts",
@@ -47,7 +42,12 @@ const TestimonialsSection = () => {
       avatar: "",
       previewOnly: false,
     },
-  ];
+  ]);
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [content, setContent] = useState("");
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitMessage, setSubmitMessage] = useState("");
 
   const fetchTestimonials = async () => {
     try {
