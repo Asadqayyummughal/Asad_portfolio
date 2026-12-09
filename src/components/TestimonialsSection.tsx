@@ -14,7 +14,6 @@ interface Testimonial {
 
 const TestimonialsSection = () => {
   const sectionRef = useRef<HTMLElement>(null);
-  const [testimonials, setTestimonials] = useState<Testimonial[]>([]);
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [content, setContent] = useState("");
