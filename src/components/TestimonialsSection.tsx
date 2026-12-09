@@ -12,7 +12,7 @@ interface Testimonial {
   previewOnly?: boolean;
 }
 
-const previewTestimonials: Testimonial[] = [
+const displayedTestimonials: Testimonial[] = [
   {
     id: -1,
     name: "Daniel Roberts",
@@ -50,12 +50,12 @@ const TestimonialsSection = () => {
   const [content, setContent] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitMessage, setSubmitMessage] = useState("");
-  const displayedTestimonials =
-    testimonials.length > 0
-      ? testimonials
-      : import.meta.env.DEV
-        ? previewTestimonials
-        : [];
+  // const displayedTestimonials =
+  //   testimonials.length > 0
+  //     ? testimonials
+  //     : import.meta.env.DEV
+  //       ? previewTestimonials
+  //       : [];
 
   const fetchTestimonials = async () => {
     try {
