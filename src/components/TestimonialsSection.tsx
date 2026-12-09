@@ -166,12 +166,12 @@ const TestimonialsSection = () => {
             Say About Me
           </h2>
         </div>
-        <div className="testimonials-header__right">
+        {/* <div className="testimonials-header__right">
           <p className="testimonials-intro">
             Have we worked together? I’d love to hear about your experience. You
             can leave genuine feedback below.
           </p>
-        </div>
+        </div> */}
       </div>
 
       {/* Cards */}
