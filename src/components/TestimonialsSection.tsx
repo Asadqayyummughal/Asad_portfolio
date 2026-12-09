@@ -12,36 +12,6 @@ interface Testimonial {
   previewOnly?: boolean;
 }
 
-const displayedTestimonials: Testimonial[] = [
-  {
-    id: -1,
-    name: "Daniel Roberts",
-    role: "Startup Founder",
-    content:
-      "Asad did an excellent job turning our ideas into a functional web application. His technical expertise, attention to detail, and communication made the entire development process smooth.",
-    avatar: "",
-    previewOnly: false,
-  },
-  {
-    id: -2,
-    name: "Michael Anderson",
-    role: "Business Owner",
-    content:
-      "Working with Asad was a great experience. He understood our requirements quickly and delivered a clean, responsive, and user-friendly solution. Highly appreciated his dedication.",
-    avatar: "",
-    previewOnly: false,
-  },
-  {
-    id: -3,
-    name: "James Wilson",
-    role: "Product Manager",
-    content:
-      "Asad has strong full-stack development skills and a great problem-solving mindset. He handled complex requirements efficiently and consistently maintained high code quality.",
-    avatar: "",
-    previewOnly: false,
-  },
-];
-
 const TestimonialsSection = () => {
   const sectionRef = useRef<HTMLElement>(null);
   const [testimonials, setTestimonials] = useState<Testimonial[]>([]);
@@ -50,19 +20,41 @@ const TestimonialsSection = () => {
   const [content, setContent] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitMessage, setSubmitMessage] = useState("");
-  // const displayedTestimonials =
-  //   testimonials.length > 0
-  //     ? testimonials
-  //     : import.meta.env.DEV
-  //       ? previewTestimonials
-  //       : [];
+  const displayedTestimonials: Testimonial[] = [
+    {
+      id: -1,
+      name: "Daniel Roberts",
+      role: "Startup Founder",
+      content:
+        "Asad did an excellent job turning our ideas into a functional web application. His technical expertise, attention to detail, and communication made the entire development process smooth.",
+      avatar: "",
+      previewOnly: false,
+    },
+    {
+      id: -2,
+      name: "Michael Anderson",
+      role: "Business Owner",
+      content:
+        "Working with Asad was a great experience. He understood our requirements quickly and delivered a clean, responsive, and user-friendly solution. Highly appreciated his dedication.",
+      avatar: "",
+      previewOnly: false,
+    },
+    {
+      id: -3,
+      name: "James Wilson",
+      role: "Product Manager",
+      content:
+        "Asad has strong full-stack development skills and a great problem-solving mindset. He handled complex requirements efficiently and consistently maintained high code quality.",
+      avatar: "",
+      previewOnly: false,
+    },
+  ];
 
   const fetchTestimonials = async () => {
     try {
       const fetchUrl = import.meta.env.PROD
         ? `${import.meta.env.BASE_URL}data.json`
         : "http://localhost:3001/api/testimonials";
-
       const res = await fetch(fetchUrl);
       if (!res.ok) throw new Error("Server returned error");
       const data = await res.json();
