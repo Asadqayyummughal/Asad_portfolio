@@ -58,9 +58,11 @@ const TestimonialsSection = () => {
       if (!res.ok) throw new Error("Server returned error");
       const data = await res.json();
 
-      const testimonialsData = import.meta.env.PROD ? data.testimonials : data;
+      const testimonialsData: Testimonial = import.meta.env.PROD
+        ? data.testimonials
+        : data;
       if (Array.isArray(testimonialsData)) {
-        setTestimonials(testimonialsData);
+        // setTestimonials((testimonials) => [...testimonials, testimonialsData]);
       }
     } catch (err) {
       console.error("Failed to fetch testimonials", err);
