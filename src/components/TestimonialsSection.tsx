@@ -62,7 +62,12 @@ const TestimonialsSection = () => {
         ? data.testimonials
         : data;
       if (Array.isArray(testimonialsData)) {
-        // setTestimonials((testimonials) => [...testimonials, testimonialsData]);
+        if (testimonialsData.length > 0) {
+          setTestimonials((testimonials) => [
+            ...testimonials,
+            testimonialsData,
+          ]);
+        }
       }
     } catch (err) {
       console.error("Failed to fetch testimonials", err);
